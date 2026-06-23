@@ -1,0 +1,26 @@
+# Build outputs
+target/
+node_modules/
+allure-results/
+logs/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Secrets
+.env
+*.env
+
+# Mobile binaries and heavy evidence
+*.apk
+*.mp4
+*.mov
+*.avi
+
+# Generated QA render artifacts
+entregable/_qa_render/
+
+# Course PDFs are not needed in the source repo
+*.pdf
