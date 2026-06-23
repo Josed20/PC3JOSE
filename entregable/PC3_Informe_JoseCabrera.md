@@ -232,3 +232,78 @@ PC3pruevadesoftware/lab_appium/Laboratorio_Appium_MotoG22.md
 - [ ] Pruebas cloud ejecutadas.
 - [ ] Screenshots completos insertados.
 - [ ] Informe exportado a Word o PDF.
+
+
+---
+
+## Anexo de capturas generadas
+
+Estas capturas se generaron desde archivos y salidas reales del repositorio local. Las capturas de Appium/Vysor/ejecucion real estan marcadas como pendientes porque deben tomarse desde la VM con el dispositivo conectado.
+
+### Repositorio GitHub
+
+![Repositorio GitHub](evidencias/02_framework_basico/repositorio_github.png)
+
+### Proyecto Maven en IntelliJ
+
+![Proyecto Maven en IntelliJ](evidencias/02_framework_basico/proyecto_intellij.png)
+
+### Dependencias Maven
+
+![Dependencias Maven](evidencias/02_framework_basico/pom_xml.png)
+
+### Codigo de pruebas basicas - parte 1
+
+![Codigo de pruebas basicas - parte 1](evidencias/02_framework_basico/codigo_tests_basicos_1.png)
+
+### Codigo de pruebas basicas - parte 2
+
+![Codigo de pruebas basicas - parte 2](evidencias/02_framework_basico/codigo_tests_basicos_2.png)
+
+### Estructura por capas
+
+![Estructura por capas](evidencias/04_framework_capas_ia/estructura_capas.png)
+
+### Pages / Screens
+
+![Pages / Screens](evidencias/04_framework_capas_ia/pages.png)
+
+### Drivers y Utils
+
+![Drivers y Utils](evidencias/04_framework_capas_ia/drivers_utils.png)
+
+### Tests por capas
+
+![Tests por capas](evidencias/04_framework_capas_ia/tests_capas.png)
+
+### Proyecto WebDriverIO
+
+![Proyecto WebDriverIO](evidencias/05_browserstack/proyecto_wdio.png)
+
+### Configuracion BrowserStack
+
+![Configuracion BrowserStack](evidencias/05_browserstack/browserstack_config.png)
+
+### Codigo cloud - parte 1
+
+![Codigo cloud - parte 1](evidencias/05_browserstack/codigo_cloud_1.png)
+
+### Codigo cloud - parte 2
+
+![Codigo cloud - parte 2](evidencias/05_browserstack/codigo_cloud_2.png)
+
+### Entregable generado
+
+![Entregable generado](evidencias/06_laboratorios/entregable_generado.png)
+
+### Laboratorio Appium documentado
+
+![Laboratorio Appium documentado](evidencias/06_laboratorios/lab_appium_documentado.png)
+
+### Ambiente Appium pendiente de VM
+
+![Ambiente Appium pendiente de VM](evidencias/01_ambiente/capturas_pendientes_vm.png)
+
+### Ejecucion local pendiente de VM
+
+![Ejecucion local pendiente de VM](evidencias/03_ejecucion_local/capturas_pendientes_ejecucion.png)

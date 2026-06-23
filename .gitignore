@@ -20,7 +20,7 @@ logs/
 *.avi
 
 # Generated QA render artifacts
-entregable/_qa_render/
+entregable/_qa_render*/
 
 # Course PDFs are not needed in the source repo
 *.pdf
